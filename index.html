@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0c0e"><title>TIOVAUU_OFFICIAL | Marcação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"><script defer src="/client.js"></script>
+</head>
+<body>
+<header class="hero"><div class="wrap"><div class="eyebrow">BARBEARIA · MARCAÇÃO ONLINE</div><h1>TIOVAUU_OFFICIAL</h1><p>O teu estilo começa com uma marcação.</p><div class="trust"><span>◆ Preços transparentes</span><span>◆ Confirmação direta</span><span>◆ Atendimento personalizado</span></div></div></header>
+<main class="wrap">
+<form id="bookingForm" class="panel">
+<section><h2><i>1</i> Os teus dados</h2>
+<div class="field"><label for="name">Nome completo</label><input id="name" required maxlength="120" placeholder="Como te chamas?"></div>
+<div class="field"><label for="phone">Telefone / WhatsApp</label><input id="phone" required type="tel" inputmode="tel" placeholder="+244 9XX XXX XXX"></div>
+<div class="field"><label for="location">Onde te encontras?</label><input id="location" required maxlength="500" placeholder="Bairro, município e ponto de referência"></div></section>
+<section><h2><i>2</i> Escolhe o serviço</h2><div id="services" class="services"><p>A carregar serviços...</p></div></section>
+<section><h2><i>3</i> Data e observações</h2>
+<div class="two"><div class="field"><label for="date">Data pretendida</label><input id="date" type="date"></div><div class="field"><label for="time">Hora pretendida</label><input id="time" type="time"></div></div>
+<div class="field"><label for="notes">Observações (opcional)</label><textarea id="notes" rows="3" maxlength="1000" placeholder="Ex.: degradê baixo, referência, detalhes..."></textarea></div>
+<div class="total"><span>Total estimado</span><strong id="total">Escolhe um serviço e preço</strong></div>
+<button class="button" type="submit" id="submitBtn">Enviar pedido de marcação</button><p class="muted center">O pedido só fica confirmado depois de receberes a resposta da barbearia.</p>
+<div id="feedback" role="status" class="feedback"></div></section>
+</form>
+<aside class="contact panel"><h2>Precisas de falar connosco?</h2><p>Entra em contacto diretamente com a barbearia.</p><a id="callLink" class="button secondary" href="tel:+244922239275">Ligar para a barbearia</a><a id="waLink" class="button whatsapp" href="https://wa.me/244922239275" target="_blank" rel="noopener">Conversar pelo WhatsApp</a></aside>
+</main>
+<footer><p><strong>TIOVAUU_OFFICIAL</strong><br>Barbearia · Marcações online</p><a href="/admin">Acesso do administrador</a></footer>
+</body></html>

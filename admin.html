@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0c0e"><title>Painel ADM | TIOVAUU_OFFICIAL</title><link rel="stylesheet" href="/style.css"><script defer src="/admin.js"></script></head>
+<body class="admin-body">
+<header class="admin-head"><div class="wrap headrow"><div><div class="eyebrow">ÁREA RESTRITA</div><h1>TIOVAUU_OFFICIAL <small>· ADM</small></h1></div><button id="logout" class="button secondary hidden">Terminar sessão</button></div></header>
+<main class="wrap admin-main">
+<section id="loginPanel" class="panel login-panel"><h2>Entrar no painel</h2><p class="muted">Acesso exclusivo do administrador.</p><form id="loginForm"><div class="field"><label for="password">Palavra-passe</label><input id="password" type="password" required autocomplete="current-password"></div><button class="button" type="submit">Entrar</button><div id="loginError" class="feedback" role="alert"></div></form></section>
+<section id="dashboard" class="hidden">
+<div class="stats"><div class="stat"><span>Total de pedidos</span><strong id="countTotal">0</strong></div><div class="stat"><span>Novos</span><strong id="countNew">0</strong></div><div class="stat"><span>Confirmados</span><strong id="countConfirmed">0</strong></div><div class="stat"><span>Concluídos</span><strong id="countDone">0</strong></div></div>
+<div class="toolbar"><div><h2>Pedidos dos clientes</h2><p class="muted">Atualização automática a cada 10 segundos.</p></div><button id="refresh" class="button secondary">Atualizar agora</button></div>
+<div id="bookingList" class="booking-list"><p>A carregar...</p></div>
+<p class="muted small">Para ligares a um cliente, usa o botão “Ligar”. Para responder por WhatsApp, usa “WhatsApp”. As chamadas passam pela rede telefónica do teu dispositivo.</p>
+</section>
+</main>
+<footer><p><strong>TIOVAUU_OFFICIAL</strong> · Painel administrativo</p><a href="/">Voltar ao site</a></footer>
+</body></html>
